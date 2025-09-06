@@ -1,4 +1,4 @@
-Atividade proposta: Você foi contratado para desenvolver um sistema simples de gestão de notas de alunos. O sistema deve permitir que o usuário adicione notas, calcule a média das notas, determine a situação do aluno (aprovado ou reprovado), e exiba um relatório final. Utilize estruturas condicionais, de  repetição e funções.
+Atividade proposta: Desenvolver um sistema simples de gestão de notas de alunos. O sistema deve permitir que o usuário adicione notas, calcule a média das notas, determine a situação do aluno (aprovado ou reprovado), e exiba um relatório final. Utilize estruturas condicionais, de  repetição e funções.
 
 Cadastro de Notas:
 
